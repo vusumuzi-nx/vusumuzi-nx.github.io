@@ -2218,7 +2218,7 @@ input, select, textarea {
 	}
 
 		.main > header {
-			background: #fff;
+			background: #f9f8f6;
 			text-align: center;
 			padding: 5em 0 5em 0;
 			margin: 0;
@@ -2261,6 +2261,7 @@ input, select, textarea {
 /* Footer */
 
 	#footer {
+		background: #f9f8f6;
 		position: relative;
 		margin: 0;
 		text-align: center;

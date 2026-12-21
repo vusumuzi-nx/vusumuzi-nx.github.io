@@ -2520,7 +2520,7 @@ input, select, textarea {
 				top: 0;
 				width: 275px;
 				z-index: 10002;
-				background: #242730 url("images/overlay.png");
+				background: #1e2022 url("images/overlay.png");
 				box-shadow: inset -3px 0px 4px 0px rgba(0, 0, 0, 0.1);
 			}
 
@@ -3055,16 +3055,18 @@ input, select, textarea {
 		display: flex;
 		flex-direction: column;
 		gap: 1.25rem;
+		align-items: center;
 		}
 
 	.recommendation-card {
 		justify-content: space-between;
 		padding-right: 3em;
+		width: 75%;
 		}
-
+		
 	.recommendation-card:nth-child(2) {
-		justify-content: space-between;
-		padding-right: 4em;
+			justify-content: space-between;
+			padding-right: 4em;
 		}
 
 	.recommendations-container {
@@ -3072,7 +3074,7 @@ input, select, textarea {
 		padding: 1.5rem;
 		}
 
-	.recommendation-card:last-child {
+		.recommendation-card:last-child {
 		padding-right: 3.75em;
 		max-width: 100%;
 		}
@@ -3082,4 +3084,3 @@ input, select, textarea {
 		height: 95px;
 		}
 	}
-										
