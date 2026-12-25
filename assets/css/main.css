@@ -2938,18 +2938,17 @@ input, select, textarea {
 
 /* 3-Column Desktop Grid */
 .recommendations-grid {
-	display: grid;
+	display: flex;
 	grid-template-columns: repeat(3, 1fr);
-	gap: 2rem;
+	justify-content: space-evenly;
 }
 
 /* Individual Card Styling */
 .recommendation-card {
-	background-color: #e97770; /* Change to #1e1e1e for dark mode */
 	border-radius: 12px;
 	padding: 2.5rem 1.5rem;
 	text-align: center;
-	display: flex;
+	display: contents;
 	flex-direction: row;
 	align-items: center;
 	justify-content: space-around;
@@ -2966,7 +2965,7 @@ input, select, textarea {
 	height: 85px;
 	border-radius: 50%;
 	object-fit: cover;
-	border: 3px solid #f0f2f5;
+	border: 1.5px solid #e97770;
 }
 
 .person-info {
@@ -2978,13 +2977,11 @@ input, select, textarea {
 .person-name {
 	font-size: 1.25rem;
 	font-weight: 700;
-	color: #fff; /* Change to #ffffff for dark mode */
 	margin: 0 0 0.4rem 0;
 	}
 
 .person-role {
 	font-size: 0.95rem;
-	color: #fff; 
 	margin: 0 0 1rem 0;
 	line-height: 1.4;
 	}
@@ -3002,10 +2999,6 @@ input, select, textarea {
 
 	/* Medium-Large Screens & Small Laptops (1024px and below) */
 @media screen and (max-width: 1280px) {
-	.recommendations-grid {
-		justify-content: space-between;
-		}
-
 	.recommendation-card {
 		padding: 1.5em 1.5em;
 		}
@@ -3015,8 +3008,6 @@ input, select, textarea {
 @media screen and (max-width: 980px) {
 	.recommendations-grid {
 		display: flex;
-		grid-template-columns: repeat(2, 1fr);
-		gap: 1.5em;
 	}
 
 /* Centers the 3rd card neatly underneath the first two on tablets */
@@ -3026,7 +3017,6 @@ input, select, textarea {
 		
 		.recommendation-card {
 			justify-content: space-between;
-			padding-right: 1em;
 		}
 		
 		.recommendations-container {
@@ -3060,13 +3050,11 @@ input, select, textarea {
 
 	.recommendation-card {
 		justify-content: space-between;
-		padding-right: 3em;
-		width: 75%;
+		width: 100%;
 		}
 		
 	.recommendation-card:nth-child(2) {
 			justify-content: space-between;
-			padding-right: 4em;
 		}
 
 	.recommendations-container {
@@ -3075,12 +3063,11 @@ input, select, textarea {
 		}
 
 		.recommendation-card:last-child {
-		padding-right: 3.75em;
 		max-width: 100%;
 		}
 
 	.profile-img {
-		width: 95px;
-		height: 95px;
+		width: 65px;
+		height: 65px;
 		}
 	}
