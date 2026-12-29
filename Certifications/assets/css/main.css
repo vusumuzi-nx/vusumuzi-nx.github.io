@@ -2335,6 +2335,7 @@ input, select, textarea {
 
 				#footer .copyright {
 					margin-top: 2em;
+					border-bottom: solid 1px #e97770;
 				}
 
 	}
@@ -2502,14 +2503,14 @@ input, select, textarea {
 	}
 
    .language-info {
-	  width: 34em;
+	  width: 30em;
 	}
 }
 
 /* 476px - Phone Portrait */
 @media screen and (max-width: 479px) {
 	.language-info {
-	   width: 24em;
+	   width: 20em;
 	 }
 	
 }

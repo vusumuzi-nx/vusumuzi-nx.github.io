@@ -1685,7 +1685,7 @@ input, select, textarea {
 				line-height: 2.5em;
 				margin-right: 0.75em;
 				position: absolute;
-				left: -5px;
+				left: 8px;
 				margin-top: -0.6em;
 			}
 
@@ -2317,7 +2317,7 @@ input, select, textarea {
 			}
 
 				#footer header.style1 {
-					padding-bottom: 4em;
+					border-bottom: solid 1px #e97770;
 					margin-bottom: 4em;
 				}
 
