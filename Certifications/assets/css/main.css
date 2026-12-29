@@ -139,7 +139,7 @@ input, select, textarea {
 
 	strong, b {
 		font-weight: 400;
-		color: inherit;
+		color: #e97770;
 	}
 
 	.dark strong, .dark b {
@@ -2413,26 +2413,6 @@ input, select, textarea {
 
 	}
 
-/* back-btn */
-
-.floating-back-btn {
-	width: 54px;
-	height: 38px;
-	position: fixed;
-	top: 6px;
-	left: 6px;
-	z-index: 9999;
-	text-align: center;
-	background-color: rgba(92, 95, 103, 0.5);
-	color: #e97770;
-	border-radius: 0.25em;
-	text-decoration: none;
-	font-size: 14px;
-	line-height: 38px;
-	font-weight: 600;
-	display: block;
-}
-
 /* Languages Section */
 
 /* Base Styles */
@@ -2460,7 +2440,7 @@ input, select, textarea {
   display: flex;
   flex-direction: row;
   justify-content: space-evenly;
-  gap: 0.5rem;
+  margin-top: 1em;
 }
 
 .language-info {
@@ -2517,11 +2497,19 @@ input, select, textarea {
   .language-item {
 	display: flex;
   	flex-direction: column;
-  	gap: 0.5rem;
+  	gap: 0.8rem;
 	align-items: center;
 	}
 
    .language-info {
-	  width: 24em;
+	  width: 34em;
 	}
+}
+
+/* 476px - Phone Portrait */
+@media screen and (max-width: 479px) {
+	.language-info {
+	   width: 24em;
+	 }
+	
 }

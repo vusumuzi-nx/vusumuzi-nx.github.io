@@ -139,7 +139,7 @@ input, select, textarea {
 
 	strong, b {
 		font-weight: 400;
-		color: inherit;
+		color: #e97770;
 	}
 
 	.dark strong, .dark b {
@@ -2491,23 +2491,3 @@ input, select, textarea {
 				}
 
 	}
-
-/* back-btn */
-
-.floating-back-btn {
-	width: 54px;
-	height: 38px;
-	position: fixed;
-	top: 6px;
-	left: 6px;
-	z-index: 9999;
-	text-align: center;
-	background-color: rgba(92, 95, 103, 0.5);
-	color: #e97770;
-	border-radius: 0.25em;
-	text-decoration: none;
-	font-size: 14px;
-	line-height: 38px;
-	font-weight: 600;
-	display: block;
-}
